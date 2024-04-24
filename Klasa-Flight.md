@@ -1,3 +1,11 @@
+### Konstruktor: 
+new Flight(String flightNo, String originAirp, String destinationAirp, Timestamp depTime, Timestamp arrTime, int maxNoOfSeats)
+### Konstruktor 2: 
+new Flight(int id, String flightNo, String originAirp, String destinationAirp, Timestamp depTime, Timestamp arrTime, int maxNoOfSeats)
+
+
+Konstruktor może zwrócić wyjątek `IllegalArgumentException` w przypadku błędnych argumentów konstruktora
+
 Opis metod:
 * `boolean isFlightNumberCorrect(String flightNumber)` - weryfikacja podanego numeru lotu zgodnie z zasadami numeracji IATA
 * `String getFlightNumber()` - zwraca numer lotu
